@@ -18,3 +18,11 @@ PTHREAD_CANCEL_ASYNCHRONOUS: 在收到取消请求后，立即取消线程执行
 `void pthread_testcancel(void)`
 
 > 参考：https://my.oschina.net/u/178323/blog/32535
+
+## pthread_self
+`pthread_t pthread_self()`
+获取线程本身id
+
+## pthread_detach
+`pthread_detach(pthrrad_t tid)`
+线程进入unjoin的转态，即不需要等待父线程调用pthread_join就自动释放相关资源
